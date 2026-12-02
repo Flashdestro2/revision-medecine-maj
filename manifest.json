@@ -1,11 +1,11 @@
 {
- "version": "2026-12-02f",
+ "version": "2026-12-02g",
  "enc": true,
  "files": {
-  "bank.json": "021e24f223dfc187645487fa5274f0789965deedf36d7c51939c34121f53f787",
-  "fiches.json": "1c1302a2de2ad8effe035bfd44deb46cd18af464e16064f6d720dd786b5ec124",
-  "local.json": "4da4ed9068d3b77c5772431e8fa7071af42cd3e92cd4dd016aff817ebd1777b2",
-  "reco.json": "2a2f145f2ea53f1dee1a0005db68e4152437294b82ffb763326139ea5984403b"
+  "bank.json": "5342ed95769233d10945b96f8a84cacc7671183eb15763c32260858631b6e20a",
+  "fiches.json": "bf1da3c241ed5b97ad47a1b47c34873c5b71eece5b996505a863c31cc2843470",
+  "local.json": "4776cf3f4d97acb519202ffa9dd015049eacf610b1b1ee8624e4b3b8129a6186",
+  "reco.json": "3f1ea56616981fb5b25c301ad85f0ada8ed06418db93a3ba02e43282b45ecead"
  },
  "app": {
   "versionCode": 5,
