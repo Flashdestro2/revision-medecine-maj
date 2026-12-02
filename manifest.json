@@ -1,0 +1,15 @@
+{
+ "version": "2026-12-02d",
+ "enc": true,
+ "files": {
+  "bank.json": "e39d897cb1a3b8bc13830ddf4d962b74fd3462367044656dcc978c80ab1e894b",
+  "fiches.json": "c7b75d8a0d4ca22080a6f4c1e96ee65bb6c2aab76b25cfda21c5534ed48bcfc7",
+  "local.json": "b526c551d019b65272b7d38763e4f205abf77e13ccb33118f9a22678ce551248",
+  "reco.json": "b4acd37fdc9016e4a133190db260602ab4085ce6353d46bd5dad7422c97ea659"
+ },
+ "app": {
+  "versionCode": 5,
+  "url": "",
+  "note": ""
+ }
+}
